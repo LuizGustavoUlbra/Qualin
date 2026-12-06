@@ -1,0 +1,11 @@
+# Android Studio and Gradle generated/local files
+*.iml
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
